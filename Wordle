@@ -1,0 +1,32 @@
+import java.util.*;
+import java.lang.*;
+import java.io.*;
+
+class Codechef
+{
+	public static void main (String[] args) throws java.lang.Exception
+	{
+		// your code goes here
+		Scanner sc =new Scanner(System.in);
+		int t=sc.nextInt();
+		  sc.nextLine(); 
+		for(int i=0;i<t;i++){
+		    String s1=sc.nextLine();
+		    String s2=sc.nextLine();
+		    String result="";
+		    for(int j=0;j<s1.length();j++){
+		        char ch1=s1.charAt(j);
+		        char ch2=s2.charAt(j);
+		        if(ch1==ch2){
+		            result+='G';
+		        }
+		        else{
+		            result+='B';
+		        }
+		    }
+		    	System.out.println(result);
+		}
+	
+
+	}
+}
